@@ -1,0 +1,2 @@
+# Heavy ML deps (pulls torch). Installed in Docker; not needed for tests/CI.
+ultralytics==8.3.40
